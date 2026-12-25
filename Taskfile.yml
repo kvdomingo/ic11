@@ -3,9 +3,9 @@ version: 3
 tasks:
   build:
     cmds:
-      - dotnet restore
+      - dotnet restore -p:Platform="Any CPU"
       - task: generate
-      - dotnet build ./src/ic11/ic11.csproj -c Release --no-restore
+      - dotnet build ./src/ic11/ic11.csproj -c Release --no-restore -p:Platform=AnyCPU
 
   install:
     cmds:
