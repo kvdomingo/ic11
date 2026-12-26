@@ -18,4 +18,4 @@ tasks:
 
   generate:
     dir: grammars
-    cmd: antlr4 -o ../src/ic11/generated -visitor Ic11.g4
+    cmd: antlr4 -v 4.13.2 -o ../src/ic11/generated -visitor Ic11.g4
